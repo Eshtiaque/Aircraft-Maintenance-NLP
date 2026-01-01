@@ -53,5 +53,4 @@ The system was tested against real-world scenarios to ensure reliability:
 This project demonstrates that while traditional sequential models like LSTM are effective, **BERT Transformers** provide a more robust and reliable solution for industrial safety applications. The combination of deep learning and deterministic safety rules creates a reliable tool for automated maintenance auditing.
 
 ---
-**Developed by:** [Your Name]  
-**Field:** Smart Manufacturing & Aviation Safety
+**Developed by:** [Eshtiaque Ahmed]  
